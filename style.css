@@ -1,0 +1,183 @@
+body {
+    background-color: lightgray;
+}
+.header {
+    background-color: darkblue;
+    text-align: center;
+    padding: 50px 20px;
+    border-radius: 15px;
+    width: 90%;
+    margin:auto;
+    margin-top:20px
+}
+.header h1 {
+    color: white;
+    font-size: 50px;
+    margin-bottom:0 ;
+}
+.header p {
+    color: rgb(164, 164, 164);
+    font-size: 20px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+.header a {
+display: inline-block;
+margin: 15px 5px 5px;
+padding: 15px;
+background: rgba(255, 255, 255, 0.05);
+color: white;
+text-decoration: none;
+border-radius: 15px;
+border: 1px solid rgba(300, 300, 300, 0.3);
+}
+.about {
+    width: 90%;
+    margin:auto;
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 25px 20px;
+}
+.about h1 {
+    color: rgb(78, 78, 175);
+}
+.about img {
+    width: 10%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;    
+}
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.about-content p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+.about-text {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+    flex: 1;
+}
+.about button {
+    padding: 15px 25px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size:15px
+}
+.skills {
+    width: 90%;
+    margin: auto;
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 35px 20px;
+
+}
+.skills h1 {
+    color: rgb(78, 78, 175);
+}
+.skills p {
+    font-size:16px;
+}
+.skills .html {
+    width: 21%;
+    display: inline-block;
+    vertical-align: top;
+    margin: 10px;
+    border: 1px solid lightgray;
+    padding: 30px 14px 14px 14px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.skills .css {
+    width: 21%;
+    display: inline-block;
+    vertical-align: top;
+    margin: 10px;
+    border: 1px solid lightgray;
+    padding: 30px 14px 14px 14px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.skills .javascript {
+    width: 21%;  
+    display: inline-block;
+    vertical-align: top;
+    margin: 10px;
+    border: 1px solid lightgray;
+    padding: 30px 14px 14px 14px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.skills .react {
+    width: 21%;
+    display: inline-block;
+    vertical-align: top;
+    margin: 10px;
+    border: 1px solid lightgray;
+    padding: 30px 14px 14px 14px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.html h1,.css h1,.javascript h1,.react h1 {
+color: rgb(78, 78, 175);
+}
+.experience {
+    width: 90%;
+    margin: auto;
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 35px 20px;
+}
+.experience h1 {
+    color: rgb(78, 78, 175);
+}
+.experience-item {
+    margin-bottom: 20px;
+    border: 1px solid lightgray;
+    border-left: 5px solid darkblue;
+    border-radius: 15px;
+    padding: 15px;
+    background-color:rgb(235, 231, 231) ;
+}
+.contact {
+    width: 90%;
+    margin: auto;
+    margin-top: 20px;
+    background-color: darkblue;
+    border-radius: 15px;
+    padding: 35px 20px;
+    color: white;
+}
+.gmail img {
+    width: 70px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.linkedin img {
+    width: 70px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.facebook img {
+    width: 70px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.whatsapp img {
+    width: 70px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.gmail, .linkedin, .facebook, .whatsapp {
+    display: inline-block;
+    margin: 10px;
+}
